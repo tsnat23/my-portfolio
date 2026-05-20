@@ -1,0 +1,104 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY PORTFOLIO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>MY PORTFOLIO</h2>
+  <ul>
+  <li><a href="#home">HOME</a></li>
+  <li><a href="#about">ABOUT</a></li>
+  <li><a href="#project">MY PROJECTS</a></li>
+  <li><a href="#community">TALENT HUB</a></li>
+  <li><a href="#contact">CONTACT</a></li>
+  </ul>
+  <button onclick="toggleMode()">🌙</button>
+  </nav>
+  <section id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>INFORMATION TECHNOLOGY Student | Web Developer | Tech Enthusiast</p>
+        <a href="#community" class="btn">Browse Talent Hub</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a student at Dire Dawa University. I am building this platform to showcase my projects and help connect skilled individuals with those who need them.</p>
+    </section>
+	<section id="project">
+	<h2>MY Projects</h2>
+	<div class="project-container">
+	<div class="project-card">
+	<h3>student managment system</h3>
+	<p> A c++ application using object-oriented programing(oop)to managae student records, grade,and registration.</p>
+	<p><b>Tech used:</b> c++,SQL</p>
+	<a href="https://github.com/tsnat23/Student-managment-system.git"target="_blank">view source code</a>
+	</div>
+	<div class="project-card">
+	<h3>personal portfolio</h3>
+	<p> A resp-onsive website built with HTML and CSS to showcase my skills and connect local talent.</p>
+	<p><b>Tech used:</b> HTML,CSS,Javascript</p>
+	<a href="#"class="btn-small">live demo</a>
+	</div>
+	</section>
+
+	
+
+    <section id="community">
+    <h2>Talent Hub</h2>
+    <p>Connect with skilled students from our community.</p>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Expertise</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Abebe D.</td>
+                    <td>C++ & SQL</td>
+                    <td><span class="status available">Available</span></td>
+                    <td><a href="mailto:abebe@example.com" class="btn-small">Hire</a></td>
+                </tr>
+                <tr>
+                    <td>Sara K.</td>
+                    <td>Web Design</td>
+                    <td><span class="status busy">Busy</span></td>
+                    <td><a href="#" class="btn-small">Message</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to work together? Send me a message!</p>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+    <script>
+        function toggleMode() {
+            var element = document.body;
+            element.classList.toggle("dark-mode");
+        }
+    </script>
+
+</body>
+</html>
+ 
+  
+ 
